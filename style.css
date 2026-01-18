@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Background image */
+body {
+  min-height: 100vh;
+  background: url("bgs.jpg") no-repeat center center / cover;
+}
+
+/* Dark overlay */
+.overlay {
+  min-height: 100vh;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Form card */
+.container {
+  background: #fff;
+  width: 100%;
+  max-width: 380px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.container p {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 18px;
+}
+
+/* Form fields */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ff7a18;
+}
+
+.password-rules {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.password-rules p {
+  margin: 4px 0;
+  color: #c0392b;
+}
+
+.password-rules p.valid {
+  color: #27ae60;
+  font-weight: 500;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #ff7a18;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.enabled {
+  opacity: 1;
+  cursor: pointer;
+}
